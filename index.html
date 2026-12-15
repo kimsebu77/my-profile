@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="서울에 사는 개발자 김세부의 포트폴리오입니다."
+    />
+    <meta name="theme-color" content="#111210" />
+    <title>김세부 | 개발자 포트폴리오</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="김세부 포트폴리오 맨 위로">김세부<span>.</span></a>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+        aria-label="메뉴 열기"
+      >
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="navigation" id="primary-navigation" aria-label="주요 메뉴">
+        <a href="#about">소개</a>
+        <a href="#work">작업</a>
+        <a href="#contact">연락</a>
+        <a class="nav-index" href="#contact">LET'S TALK <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home">
+        <div class="hero-topline mono">
+          <span>PORTFOLIO / 2026</span>
+          <span><i class="status-dot"></i> DEVELOPER · SEOUL, KR</span>
+        </div>
+        <div class="hero-content">
+          <p class="eyebrow"><span>안녕하세요,</span> 저는 <b>김세부</b>입니다.</p>
+          <h1>
+            아이디어를 코드로<br />
+            만드는 <span class="accent-word">개발자</span><span class="period">.</span>
+          </h1>
+          <div class="hero-bottom">
+            <p class="hero-description">
+              서울에 살며 웹과 소프트웨어를 만드는 개발자입니다.<br />
+              저의 작업과 관심사를 이곳에 차곡차곡 담았습니다.
+            </p>
+            <a class="round-link" href="#work" aria-label="작업 보러 가기">
+              <span>↓</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-orbit" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit-core">MAKE<br />IT MATTER</div>
+          <span class="orbit-star">✳</span>
+        </div>
+        <div class="hero-index mono"><span>01</span> / 04</div>
+      </section>
+
+      <section class="intro section-shell" id="about">
+        <div class="section-label mono"><span>01</span> / ABOUT</div>
+        <div class="intro-copy">
+          <p class="eyebrow">ABOUT ME</p>
+          <h2>
+            서울에 살고 있는 개발자 김세부입니다.<br />
+            아이디어를 직접 만들고, 사람들이 편하게 쓸 수 있도록 다듬습니다.
+          </h2>
+          <div class="intro-detail">
+            <p>
+              이곳은 제가 만든 작업과 개발 과정에서 배운 점을 소개하는
+              공간입니다. 프로젝트와 관심 분야는 내용을 더 알려주시면 함께
+              채워갈게요.
+            </p>
+            <a class="text-link" href="#contact">조금 더 알아보기 <span>↗</span></a>
+          </div>
+        </div>
+        <div class="about-meta mono">
+          <span>BASED IN <b>SEOUL, KOREA</b></span>
+          <span>ROLE <b>DEVELOPER</b></span>
+        </div>
+      </section>
+
+      <section class="work section-shell" id="work">
+        <div class="section-heading">
+          <div>
+            <div class="section-label mono"><span>02</span> / SELECTED WORK</div>
+            <h2>작업<span class="accent-word">들</span><span class="period">.</span></h2>
+          </div>
+          <p>작은 호기심에서 시작해<br />의미 있는 결과로 이어진 순간들.</p>
+        </div>
+
+        <div class="project-grid">
+          <a class="project-card project-large" href="#contact">
+            <div class="project-art art-orange">
+              <span class="art-caption mono">PROJECT / 01</span>
+              <span class="art-shape shape-sun"></span>
+              <span class="art-shape shape-ring"></span>
+              <span class="art-title">YOUR<br />NEXT<br />PROJECT</span>
+              <span class="art-mark">↗</span>
+            </div>
+            <div class="project-info">
+              <div><h3>프로젝트 이름</h3><p>프로젝트에 대한 짧은 소개를 적어주세요.</p></div>
+              <span class="project-type mono">[분야 · 연도]</span>
+            </div>
+          </a>
+          <a class="project-card" href="#contact">
+            <div class="project-art art-lilac">
+              <span class="art-caption mono">PROJECT / 02</span>
+              <span class="lilac-orb"></span>
+              <span class="lilac-type">Ideas<br />in motion.</span>
+              <span class="art-mark">↗</span>
+            </div>
+            <div class="project-info">
+              <div><h3>프로젝트 이름</h3><p>어떤 문제를 어떻게 풀었는지 소개합니다.</p></div>
+              <span class="project-type mono">[분야 · 연도]</span>
+            </div>
+          </a>
+          <a class="project-card" href="#contact">
+            <div class="project-art art-blue">
+              <span class="art-caption mono">PROJECT / 03</span>
+              <span class="blue-grid"></span>
+              <span class="blue-type">A BETTER<br />WAY TO<br /><i>CONNECT</i></span>
+              <span class="art-mark">↗</span>
+            </div>
+            <div class="project-info">
+              <div><h3>프로젝트 이름</h3><p>기억에 남는 결과와 나의 역할을 적어주세요.</p></div>
+              <span class="project-type mono">[분야 · 연도]</span>
+            </div>
+          </a>
+        </div>
+        <p class="work-note mono">PROJECTS WILL BE UPDATED WITH YOUR STORY.</p>
+      </section>
+
+      <section class="contact section-shell" id="contact">
+        <div class="section-label mono"><span>03</span> / CONTACT</div>
+        <div class="contact-content">
+          <p class="eyebrow">HAVE A GOOD PROJECT?</p>
+          <h2>함께 만들<br />이야기가 <span class="accent-word">있나요</span><span class="period">?</span></h2>
+          <p class="contact-copy">프로젝트나 협업 제안이 있으시다면 편하게 연락 주세요.</p>
+          <a class="contact-link" href="mailto:s2539@e-mirim.hs.kr">
+            <span>s2539@e-mirim.hs.kr</span><span class="contact-arrow">↗</span>
+          </a>
+        </div>
+        <div class="contact-sticker" aria-hidden="true">LET'S<br />MAKE<br />GOOD<br />THINGS <span>✳</span></div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="wordmark" href="#home">김세부<span>.</span></a>
+      <span class="footer-note mono">DESIGNED WITH INTENTION · <span id="current-year"></span></span>
+      <a class="back-top mono" href="#home">BACK TO TOP ↑</a>
+    </footer>
+  </body>
+</html>
